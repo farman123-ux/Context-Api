@@ -53,8 +53,7 @@ function Navbar() {
           <button
             type="button"
             onClick={() => setTheme(isDark ? 'light' : 'dark')}
-            className="border border-[#ded7ca] course-pointer px-3 py-2 text-xs font-semibold text-[#243d35] hover:border-[#b76e52]"
-          >
+            className="border border-[#ded7ca] cursor-pointer px-3 py-2 text-xs font-semibold text-[#243d35] hover:border-[#b76e52]"          >
             {isDark ? '☼ Light mode' : '◐ Dark mode'}
           </button>
         </div>

@@ -12,7 +12,6 @@ function Home() {
     <div>
       <section className="mx-auto grid max-w-6xl gap-10 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#b76e52]">A practical React learning space</p>
           <h1 className="mt-5 max-w-3xl font-serif text-5xl leading-[1.02] tracking-tight text-[#243d35] sm:text-6xl lg:text-7xl">
             Learn to share state <em className="font-normal text-[#b76e52]">with care.</em>
           </h1>
@@ -24,13 +23,10 @@ function Home() {
             <Link to="/learn" className="bg-[#243d35] px-5 py-3 text-sm font-semibold text-[#faf8f3] hover:bg-[#355448]">Start learning <span aria-hidden="true">→</span></Link>
             <Link to="/examples" className="border border-[#243d35] px-5 py-3 text-sm font-semibold text-[#243d35] hover:border-[#b76e52] hover:text-[#8d4e3a]">Explore examples</Link>
           </div>
-          <p className="mt-5 font-mono text-[10px] uppercase tracking-[0.1em] text-[#817d73]">No backend · No extra state libraries · Just React</p>
         </div>
 
         <aside className="border border-[#243d35] bg-[#243d35] p-6 text-[#f5f0e8] sm:p-8">
           <div className="flex items-center justify-between gap-3">
-            <p className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#e7b85e]">THE SHORT VERSION</p>
-            <span className="h-2 w-2 rounded-full bg-[#e7b85e]" aria-hidden="true" />
           </div>
           <h2 className="mt-4 font-serif text-3xl leading-tight text-[#f5f0e8]">One value.<br />Many components.</h2>
           <p className="mt-4 text-sm leading-6 text-[#d5dbd3]">
@@ -56,9 +52,8 @@ function Home() {
       </section>
 
       <section className="border-y border-[#ded7ca] bg-[#faf8f3]">
-        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:px-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16 md:py-14">
+        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 items-center sm:px-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16 md:py-14">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#b76e52]">A CLEAR START</p>
             <h2 className="mt-3 font-serif text-3xl leading-tight text-[#243d35]">What is React Context API?</h2>
           </div>
           <div className="space-y-4 text-sm leading-7 text-[#62645e]">
@@ -72,7 +67,6 @@ function Home() {
       <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#b76e52]">THE LEARNING PATH</p>
             <h2 className="mt-3 font-serif text-3xl text-[#243d35]">Small ideas, useful skills.</h2>
           </div>
           <Link to="/learn" className="text-sm font-semibold text-[#243d35] hover:text-[#b76e52]">All lessons →</Link>
@@ -90,10 +84,9 @@ function Home() {
         </div>
       </section>
 
-      <section className="bg-[#243d35] text-[#f5f0e8]">
+      <section className="bg-[#476385] text-[#f5f0e8]">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:px-8 md:grid-cols-[0.8fr_1.2fr] md:items-center md:py-12">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#d39275]">WHY CONTEXT?</p>
             <h2 className="mt-3 font-serif text-3xl">Keep shared state close to where it’s used.</h2>
           </div>
           <div className="grid gap-5 sm:grid-cols-2">
