@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
 
 const topics = [
-  ['01', 'Context API basics', 'Understand shared values and providers.'],
-  ['02', 'Prop drilling', 'See why deeply passing props gets repetitive.'],
-  ['03', 'createContext and useContext', 'Create a context and read it in a component.'],
-  ['04', 'Real application patterns', 'Practice with sign-in, cards, and forms.'],
+  ['1', 'Context API basics', 'Understand shared values and providers.'],
+  ['2', 'Prop drilling', 'See why deeply passing props gets repetitive.'],
+  ['3', 'createContext and useContext', 'Create a context and read it in a component.'],
+  ['4', 'Real application patterns', 'Practice with sign-in, cards, and forms.'],
 ]
 
 function Home() {
@@ -104,9 +104,9 @@ function Home() {
 
       <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="mt-5 grid gap-6 sm:grid-cols-3">
-          <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">01</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Read and try</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">Learn each idea with short examples and beginner-friendly explanations.</p></div>
-          <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">02</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Build a real pattern</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">Try authentication and shared cards backed by small Context providers.</p></div>
-          <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">03</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Keep the code yours</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">No backend, Redux, or extra state libraries to get in the way.</p></div>
+          <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">1</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Read and try</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">Learn each idea with short examples and beginner-friendly explanations.</p></div>
+          <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">2</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Build a real pattern</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">Try authentication and shared cards backed by small Context providers.</p></div>
+          <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">3</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Keep the code yours</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">No backend, Redux, or extra state libraries to get in the way.</p></div>
         </div>
       </section>
     </div>
