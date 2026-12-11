@@ -66,7 +66,6 @@ function Contact() {
     <div className="mx-auto grid max-w-5xl gap-10 px-5 py-10 sm:px-8 sm:py-14 md:grid-cols-[0.8fr_1.2fr]">
       <div>
         <PageIntro
-          label="GET IN TOUCH"
           title="Send a note."
           description="Have a question about a lesson or an idea for the project? Use this demo form."
         />
