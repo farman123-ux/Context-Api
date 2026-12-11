@@ -11,7 +11,6 @@ function About() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
       <PageIntro
-        label="ABOUT CONTEXTHUB"
         title="Learn by seeing context at work."
         description="ContextHub is a small educational project for React beginners. It explains Context API with plain language, short examples, and a working multi-page app."
       />
@@ -32,7 +31,6 @@ function About() {
           </p>
         </section>
         <aside className="border-l-2 border-[#b76e52] bg-[#eee9df] p-5 sm:p-7">
-          <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#b76e52]">WHY THIS PROJECT?</p>
           <h2 className="mt-3 font-serif text-2xl text-[#243d35]">A real app makes shared state concrete.</h2>
           <p className="mt-3 text-sm leading-6 text-[#62645e]">
             Instead of stopping at a diagram, this project uses contexts for a

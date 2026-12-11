@@ -96,21 +96,20 @@ function Learn() {
   return (
     <div className="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-14">
       <PageIntro
-        label="THE LEARNING GUIDE"
         title="Context, one step at a time."
         description="Start with the problem, learn the three building blocks, then see how one shared value reaches multiple components."
       />
       <nav className="my-7 flex flex-wrap gap-2 border-b border-[#ded7ca] pb-6" aria-label="Lesson topics">
         {lessons.map((lesson, index) => (
           <a key={lesson.id} href={`#${lesson.id}`} className="border border-[#ded7ca] bg-[#faf8f3] px-3 py-2 text-xs text-[#243d35] hover:border-[#b76e52]">
-            0{index + 1} {lesson.title}
+            {index + 1} {lesson.title}
           </a>
         ))}
       </nav>
       <div>
         {lessons.map((lesson, index) => (
           <article id={lesson.id} key={lesson.id} className="scroll-mt-6 grid gap-4 border-b border-[#ded7ca] py-8 md:grid-cols-[180px_1fr] md:gap-8">
-            <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#b76e52]">LESSON 0{index + 1}</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#b76e52]"></p>
             <div>
               <h2 className="font-serif text-2xl text-[#243d35]">{lesson.title}</h2>
               <p className="mt-3 max-w-3xl text-sm leading-7 text-[#62645e]">{lesson.description}</p>

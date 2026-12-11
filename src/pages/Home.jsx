@@ -103,7 +103,6 @@ function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-        <p className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#b76e52]">BUILT FOR PRACTICE</p>
         <div className="mt-5 grid gap-6 sm:grid-cols-3">
           <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">01</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Read and try</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">Learn each idea with short examples and beginner-friendly explanations.</p></div>
           <div className="border-t border-[#ded7ca] pt-4"><span className="font-mono text-xs text-[#b76e52]">02</span><h2 className="mt-2 font-serif text-xl text-[#243d35]">Build a real pattern</h2><p className="mt-2 text-sm leading-6 text-[#62645e]">Try authentication and shared cards backed by small Context providers.</p></div>
