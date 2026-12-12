@@ -107,7 +107,7 @@ function Learn() {
         ))}
       </nav>
       <div>
-        {lessons.map((lesson, index) => (
+        {lessons.map((lesson) => (
           <article id={lesson.id} key={lesson.id} className="scroll-mt-6 grid gap-4 border-b border-[#ded7ca] py-8 md:grid-cols-[180px_1fr] md:gap-8">
             <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#b76e52]"></p>
             <div>
