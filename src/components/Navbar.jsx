@@ -17,7 +17,7 @@ function Navbar() {
   }
 
   return (
-    <header className="border-b border-[#ded7ca] bg-[#faf8f3]">
+    <header className="sticky top-0 z-50 border-b border-[#ded7ca] bg-[#faf8f3]">
       <nav className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8" aria-label="Main navigation">
         <NavLink to="/" className="font-serif text-xl font-bold tracking-tight text-[#243d35]">
           Context<span className="text-[#b76e52]">Hub</span>
