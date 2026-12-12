@@ -10,7 +10,6 @@ function MyCards() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
       <PageIntro
-        label="YOUR COLLECTION"
         title="My learning cards."
         description="These cards come from CardContext. Edit or remove a note here and the dashboard will show the same updated collection."
       />

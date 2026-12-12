@@ -33,7 +33,6 @@ function AddCard() {
   return (
     <div className="mx-auto max-w-4xl px-5 py-10 sm:px-8 sm:py-14">
       <PageIntro
-        label="BUILD YOUR COLLECTION"
         title="Save a learning note."
         description="A card is a small reminder you can revisit. Your new card is added to CardContext and appears on My Cards and your dashboard."
       />
